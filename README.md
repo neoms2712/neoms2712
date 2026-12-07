@@ -27,7 +27,6 @@ I build test automation that teams actually trust: fast API checks, stable E2E s
 | Web | React, Next.js, Node.js, NestJS, Supabase |
 
 ## Working principles
-
-- A flaky test is a bug in the test suite. I fix it or delete it.
-- Tests should read like documentation.
-- Automate what is stable and valuable. Not everything deserves a script.
+- Focused on building quality into systems from the ground up,
+- through clear processes, test automation and resilient pipelines,
+- so that software works reliably for the people who depend on it.

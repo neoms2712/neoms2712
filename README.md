@@ -1,56 +1,33 @@
 <div align="center">
 
-**QA Engineer · Test Automation · SaaS Builder**
+# Hi, I'm Neo 👋
 
-*Obsessed with quality from the ground up — test architecture, automation pipelines,*  
-*and shipping software that actually works. I build, break, and experiment.*
-
-[![Profile Views](https://komarev.com/ghpvc/?username=neoms2712&color=58a6ff&style=flat&label=Profile+Views)](https://github.com/neoms2712)
-[![GitHub followers](https://img.shields.io/github/followers/neoms2712?label=Followers&style=flat&color=58a6ff)](https://github.com/neoms2712?tab=followers)
+**QA Engineer · Test Automation · ISTQB-certified**
+Augsburg, Germany
 
 </div>
 
----
+I build test automation that teams actually trust: fast API checks, stable E2E suites, and pipelines that fail for the right reasons.
 
-## 🔧 Worked With
+## What I do
 
-**QA & Testing**
+- **API testing:** collection-based suites with Bruno, run in CI
+- **E2E automation:** Playwright with TypeScript, structured for maintainability instead of copy-paste scripts
+- **Enterprise test tooling:** Tosca, including CI/CD integration and JUnit-style reporting
+- **AI-assisted QA workflows:** Claude Code, Jira and GitHub Actions wired into repeatable, reviewable processes
+- **Side projects:** I ship small full-stack apps to learn the other side of the fence (React, Next.js, Supabase)
 
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
-![Tosca](https://img.shields.io/badge/Tosca-FF6C00?style=for-the-badge&logoColor=white)
-![Bruno](https://img.shields.io/badge/Bruno-FF6C00?style=for-the-badge&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
+## Stack
 
-**Languages**
+| Area | Tools |
+|---|---|
+| Testing | Playwright, Bruno, Tosca, Postman |
+| Languages | TypeScript, JavaScript, Python, SQL |
+| CI/CD & infra | GitLab CI, GitHub Actions, Docker, GCP, Git |
+| Web | React, Next.js, Node.js, NestJS, Supabase |
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+## Working principles
 
-**Infrastructure & Tools**
-
-![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-
-**Frontend & Backend**
-
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-
----
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-neoms2712-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/neoms2712)
-
-*Happy Testing 🚀*
-
-</div>
+- A flaky test is a bug in the test suite. I fix it or delete it.
+- Tests should read like documentation.
+- Automate what is stable and valuable. Not everything deserves a script.
